@@ -4,7 +4,7 @@ import requests
 app = Flask(__name__)
 app.secret_key = 'your-secret-key'  # In production, use environment variable
 
-BACKEND_URL = "http://localhost:8001"
+BACKEND_URL = "http://localhost:8000"
 
 def login_required(f):
     def wrapper(*args, **kwargs):
